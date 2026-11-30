@@ -50,7 +50,7 @@
       <header class="article-head">
         <h1>Privacy policy</h1>
         <p class="article-lede">What QuizBlock stores, where it stays, and what it never does. The short version: no server, no account, no analytics, no ads.</p>
-        <p class="article-meta"><span>Last updated <time datetime="2026-11-25">25 November 2026</time></span></p>
+        <p class="article-meta"><span>Last updated <time datetime="2026-11-28">28 November 2026</time></span></p>
       </header>
       <div class="article-grid">
         <aside class="toc" aria-label="On this page">
@@ -70,9 +70,10 @@
 <thead><tr><th>What</th><th>Where</th><th>Why</th></tr></thead>
 <tbody><tr><td>Your settings: the sites you gate, strictness, free minutes, quiz subjects and level</td><td>Your browser (<code>chrome.storage.local</code>). If you leave <strong>Sync settings across computers</strong> on and Chrome sync is on for your profile, also in <code>chrome.storage.sync</code></td><td>To gate the sites you chose, the way you chose</td></tr>
 <tr><td>Your learning progress: which countries and questions you've seen, when they're due again, daily totals of challenges, answers and minutes, the last 50 challenges</td><td>Your browser only (<code>chrome.storage.local</code>)</td><td>Spaced repetition, the dashboard and the weekly recap</td></tr>
+<tr><td>Your answer history: for each answer, which country or question it was, when, whether you got it right and how it was asked (typed, from options, on a map)</td><td>Your browser only (IndexedDB). Never synced or uploaded</td><td>So the review schedule can be fitted to how you remember</td></tr>
 <tr><td>Decks you import (a CSV, or a deck from Anki) and their pictures</td><td>Your browser only (<code>chrome.storage.local</code> and IndexedDB). Never synced or uploaded</td><td>To quiz you on your own cards</td></tr>
 <tr><td>Unlocks and pending challenges: how much time you have left on a site today, and the challenge waiting for you</td><td>Your browser only (<code>chrome.storage.local</code>)</td><td>So a reload can't re-roll a challenge, and time is counted correctly</td></tr></tbody></table>
-<p>Daily totals are kept for 60 days, then deleted automatically.</p>
+<p>Daily totals are kept for 60 days, then deleted automatically. Your answer history is kept until you reset your progress or uninstall QuizBlock.</p>
 <p><strong>Settings sync.</strong> When settings sync is on, Chrome copies your settings (not your progress) to the other computers where you're signed in to the same Chrome profile. This goes through Google's Chrome sync service under <a href="https://policies.google.com/privacy">Google's privacy policy</a>; QuizBlock itself never receives it. You can turn it off in QuizBlock's Settings, under <em>Your data</em>.</p>
 <h2 id="what-quizblock-can-see">What QuizBlock can see</h2>
 <ul>
@@ -84,12 +85,12 @@
 <h2 id="what-quizblock-doesnt-do">What QuizBlock doesn't do</h2>
 <ul>
 <li>It makes no network requests. Maps and the question bank are built into the extension.</li>
-<li>It doesn't use cookies, trackers, analytics or third-party code that phones home.</li>
+<li>It doesn't use cookies, trackers, analytics or third-party code that phones home. The open-source code it includes is listed, with its licences, in the extension's THIRD_PARTY_NOTICES.txt.</li>
 <li>It doesn't sell, rent or transfer any data, and doesn't use it for advertising, credit-worthiness or anything unrelated to gating your chosen sites.</li></ul>
 <h2 id="your-control">Your control</h2>
 <ul>
-<li><strong>Back up and restore:</strong> Settings → <em>Your data</em> → <em>Export backup</em> downloads your settings and progress as a JSON file; <em>Restore a backup</em> reads one back in. The file never leaves your computer unless you move it.</li>
-<li><strong>Erase progress:</strong> Settings → <em>Your data</em> → <em>Reset progress</em>.</li>
+<li><strong>Back up and restore:</strong> Settings → <em>Your data</em> → <em>Export backup</em> downloads your settings, progress and answer history as a JSON file; <em>Restore a backup</em> reads one back in. The file never leaves your computer unless you move it.</li>
+<li><strong>Erase progress:</strong> Settings → <em>Your data</em> → <em>Reset progress</em>. This erases your answer history too.</li>
 <li><strong>Remove a deck:</strong> Settings → <em>What you want to learn</em> → the × beside it. Its cards and pictures are deleted from your browser.</li>
 <li><strong>Stop syncing:</strong> turn off <em>Sync settings across computers</em>. Settings already in Chrome sync can be removed with Chrome's own controls for your synced data (chrome://settings/syncSetup).</li>
 <li><strong>Remove everything:</strong> uninstalling QuizBlock deletes all its local data from that browser. When QuizBlock is removed, the browser opens one static “before you go” page from this website; it runs no scripts and records nothing, and no information about you is sent with it.</li></ul>

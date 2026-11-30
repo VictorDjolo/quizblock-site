@@ -18,7 +18,7 @@
   <meta property="og:url" content="https://victordjolo.github.io/quizblock-site/guides/add-your-own-decks/">
   <meta property="og:image" content="https://victordjolo.github.io/quizblock-site/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Add your own flashcard decks","description":"Import your own questions into QuizBlock from a CSV or TSV file or an Anki deck, and see how they mix into quizzes and how answers are checked.","datePublished":"2026-11-26","dateModified":"2026-11-26","author":{"@type":"Organization","name":"QuizBlock","url":"https://victordjolo.github.io/quizblock-site/"},"publisher":{"@type":"Organization","name":"QuizBlock","url":"https://victordjolo.github.io/quizblock-site/","logo":{"@type":"ImageObject","url":"https://victordjolo.github.io/quizblock-site/img/icon-128.png"}},"image":"https://victordjolo.github.io/quizblock-site/img/og.png","mainEntityOfPage":"https://victordjolo.github.io/quizblock-site/guides/add-your-own-decks/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Add your own flashcard decks","description":"Import your own questions into QuizBlock from a CSV or TSV file or an Anki deck, and see how they mix into quizzes and how answers are checked.","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"QuizBlock","url":"https://victordjolo.github.io/quizblock-site/"},"publisher":{"@type":"Organization","name":"QuizBlock","url":"https://victordjolo.github.io/quizblock-site/","logo":{"@type":"ImageObject","url":"https://victordjolo.github.io/quizblock-site/img/icon-128.png"}},"image":"https://victordjolo.github.io/quizblock-site/img/og.png","mainEntityOfPage":"https://victordjolo.github.io/quizblock-site/guides/add-your-own-decks/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"QuizBlock","item":"https://victordjolo.github.io/quizblock-site/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://victordjolo.github.io/quizblock-site/guides/"},{"@type":"ListItem","position":3,"name":"Add your own flashcard decks","item":"https://victordjolo.github.io/quizblock-site/guides/add-your-own-decks/"}]}</script>
 </head>
 <body class="page">
@@ -52,7 +52,7 @@
         <nav class="crumbs" aria-label="Breadcrumb"><a href="../../guides/">Guides</a></nav>
         <h1>Add your own flashcard decks</h1>
         <p class="article-lede">Turn a CSV, TSV or Anki deck into questions QuizBlock asks in its quizzes, next to its own subjects or on their own.</p>
-        <p class="article-meta"><span>Updated <time datetime="2026-11-26">26 November 2026</time></span><span>5 min read</span></p>
+        <p class="article-meta"><span>Updated <time datetime="2026-11-28">28 November 2026</time></span><span>6 min read</span></p>
       </header>
       <div class="article-grid">
         <aside class="toc" aria-label="On this page">
@@ -116,10 +116,10 @@ Chemical symbol for gold,Au,From the Latin word aurum.</code></pre>
 <p>To change a deck, edit the file and import it again under the same name: the button says <strong>Update deck</strong>, and cards whose question hasn’t changed keep their progress.</p>
 
 <h2 id="how-decks-mix-into-quizzes">How decks mix into quizzes</h2>
-<p>A deck works like one more subject. Click its name in <strong>Your own decks</strong> to switch it off or back on; that’s instant. Under your decks, <strong>Quizzes ask</strong> offers two ways to use them:</p>
+<p>A deck works like one more subject. Click its name in <strong>Your own decks</strong> to switch it off or back on; that’s instant. What else is switched on decides how they’re used:</p>
 <ul>
-  <li><strong>Subjects and decks:</strong> your cards make up no more than half of a quiz’s questions, alongside at least one built-in subject. Map challenges carry on as before.</li>
-  <li><strong>Only my cards:</strong> every challenge is a quiz from your cards, with no maps. It needs at least 50 cards in the decks switched on, and applies at once. See <a href="../../guides/anki-decks/">import Anki decks</a> for how it picks cards.</li>
+  <li><strong>With at least one subject on:</strong> your cards make up no more than half of a quiz’s questions. Map challenges carry on as before.</li>
+  <li><strong>With every subject off:</strong> every challenge is a quiz from your cards, with no maps. It needs at least 50 cards in the decks switched on (with fewer, every subject joins in until you have 50), and applies at once. See <a href="../../guides/anki-decks/">import Anki decks</a> for how it picks cards.</li>
   <li><strong>Spaced repetition applies.</strong> Cards you miss come back sooner; ones you know, less and less often. See <a href="../../guides/how-challenges-work/">how challenges work</a>.</li>
   <li><strong>Never to switch a site off.</strong> That quiz always uses QuizBlock’s own questions.</li>
 </ul>
@@ -128,7 +128,7 @@ Chemical symbol for gold,Au,From the Latin word aurum.</code></pre>
 <p>Every card is checked: you either pick from four options or type the answer.</p>
 <ul>
   <li>A card with its own three wrong answers is always multiple choice.</li>
-  <li>A card without them is sometimes multiple choice, using three other answers from the same deck as wrong options, and otherwise typed. The wrong options are answers of the same kind and length (a number for a number), so the deck needs at least three like that.</li>
+  <li>A card without them is multiple choice while it’s new or you’ve just missed it, using three other answers from the same deck as wrong options, and typed once you know it. The wrong options are answers of the same kind and length (a number for a number), so the deck needs at least three like that; without them, it’s typed.</li>
   <li>Answers of 41 to 160 characters are always multiple choice, so they need their own three wrong answers or three like them in the deck; otherwise they’re left out.</li>
   <li>Typed answers ignore capitals, accents, full stops, commas, apostrophes, hyphens and a leading “the” (or “le”, “la”, “der”, “il” and the like).</li>
   <li>Small slips count as right: one wrong, missing or extra character in answers of five to eight characters, two in longer ones. QuizBlock shows the right spelling. Answers of four characters or fewer must be exact.</li>
