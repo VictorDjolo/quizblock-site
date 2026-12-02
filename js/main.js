@@ -275,7 +275,7 @@ if (stepsRoot) {
 
 }
 
-/* Magnetic buttons: they drift a few pixels towards the cursor. ------------- */
+/* Magnetic buttons: they drift a few pixels toward the cursor. ------------- */
 
 if (fine && !reduced) {
   for (const el of $$('[data-magnetic]')) {
@@ -299,7 +299,7 @@ if (fine && !reduced) {
 /* A question to try: from the extension's question bank, word for word. ----- */
 
 const CARDS = [
-  { subject: 'Nature', plate: 'var(--mint)', q: 'What colour is a polar bear’s skin?', options: ['Pink', 'Black', 'White', 'Grey'], answer: 1, fact: 'Its fur isn’t really white either: each hair is transparent and looks white because it scatters light, much as snow does.' },
+  { subject: 'Nature', plate: 'var(--mint)', q: 'What color is a polar bear’s skin?', options: ['Pink', 'Black', 'White', 'Gray'], answer: 1, fact: 'Its fur isn’t really white either: each hair is transparent and looks white because it scatters light, much as snow does.' },
   { subject: 'Language', plate: 'var(--peach)', q: 'The word “quarantine” comes from the Italian for how many days?', options: ['Fourteen', 'Thirty', 'Forty', 'Ten'], answer: 2, fact: 'Ragusa (now Dubrovnik) began isolating ships from plague areas for 30 days in 1377. The wait was later stretched to “quaranta giorni” — forty days.' },
   { subject: 'Geography', plate: 'var(--sage)', q: 'Victoria Falls is on which river?', options: ['Limpopo', 'Congo', 'Zambezi', 'Orange'], answer: 2, fact: 'Its local name, Mosi-oa-Tunya, means “the smoke that thunders” — the spray can be seen from many kilometres away.' },
   { subject: 'Music', plate: 'var(--plum)', q: 'Who composed The Four Seasons?', options: ['Arcangelo Corelli', 'Antonio Vivaldi', 'Johann Sebastian Bach', 'George Frideric Handel'], answer: 1, fact: 'The four violin concertos were published in 1725 with sonnets — possibly by Vivaldi himself — describing the scenes the music paints.' },
